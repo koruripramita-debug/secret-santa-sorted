@@ -60,24 +60,70 @@ st.set_page_config(
     layout="centered"
 )
 
+
 st.markdown("""
 <style>
+/* Main background */
 .stApp {
     background: linear-gradient(135deg, #fff0f3, #ffe4e8);
+    color: #38212b;
 }
-h1, h2, h3 {
-    color: #a31635;
+
+/* Main headings */
+.stApp h1 {
+    color: #9d174d !important;
+    font-weight: 800;
 }
-.stButton button {
-    background-color: #c9184a;
-    color: white;
+
+.stApp h2, .stApp h3 {
+    color: #be123c !important;
+}
+
+/* Paragraphs and normal text */
+.stApp p,
+.stApp li,
+.stApp label,
+.stApp .stMarkdown,
+.stApp [data-testid="stCaptionContainer"] {
+    color: #38212b !important;
+}
+
+/* Input fields */
+.stApp input,
+.stApp textarea {
+    background-color: #ffffff !important;
+    color: #38212b !important;
+    border: 1px solid #e5a0b4 !important;
+}
+
+/* Buttons */
+.stApp .stButton button,
+.stApp .stFormSubmitButton button {
+    background-color: #c9184a !important;
+    color: #ffffff !important;
     border-radius: 12px;
     border: none;
-    padding: 10px 20px;
+    font-weight: bold;
 }
-.stButton button:hover {
-    background-color: #a4133c;
-    color: white;
+
+.stApp .stButton button:hover,
+.stApp .stFormSubmitButton button:hover {
+    background-color: #a4133c !important;
+    color: #ffffff !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #251b20;
+}
+
+[data-testid="stSidebar"] * {
+    color: #ffffff;
+}
+
+/* Alerts */
+.stAlert {
+    border-radius: 12px;
 }
 </style>
 """, unsafe_allow_html=True)
