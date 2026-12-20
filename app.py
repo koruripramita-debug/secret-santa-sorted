@@ -167,14 +167,14 @@ if page == "Welcome":
         text-align: center;
         margin-bottom: 30px;
     ">
-        <p style="
-            color: #FAF9F6;
+        <div style="
+            color: white !important;
             font-size: 40px;
             font-weight: 900;
-            margin: 0;
+            font-family: Arial, sans-serif;
         ">
             ✨🎁✨ WELCOME ✨🎁✨
-        </p>
+        </div>
     </div>
     """, unsafe_allow_html=True)
 
