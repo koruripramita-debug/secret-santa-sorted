@@ -181,8 +181,6 @@ if page == "Welcome":
     """, unsafe_allow_html=True)
 
 elif page == "Home":
-    
-if page == "Home":
     st.title("🎅 Secret Santa, Sorted")
     st.subheader("A little magic, wherever your friends are! 🎁")
     st.write("""
