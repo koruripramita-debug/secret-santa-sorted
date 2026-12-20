@@ -148,7 +148,7 @@ st.sidebar.title("🎄 Secret Santa")
 st.sidebar.caption("Make gifting magical!")
 page = st.sidebar.radio(
     "Navigate",
-    ["Home", "Create a Group", "Join a Group",
+    ["Welcome", "Home", "Create a Group", "Join a Group",
      "Reveal My Secret Santa", "Group Organizer"]
 )
 
