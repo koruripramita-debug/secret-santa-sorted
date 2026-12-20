@@ -158,37 +158,24 @@ page = st.sidebar.radio(
 # -----------------------------
 
 if page == "Welcome":
-    st.markdown(
-        """
-        <div style="
-            background: linear-gradient(135deg, #064e3b, #14532d);
-            padding: 60px 20px;
-            border-radius: 25px;
-            text-align: center;
-            border: 2px solid #d4af37;
-        ">
-        """,
-        unsafe_allow_html=True
-    )
-    
-    st.markdown(
-    "<p style='color:white !important; font-size:24px;'>✨ WELCOME ✨</p>",
-    unsafe_allow_html=True
-    )
-    
-    st.markdown(
-        "<h1 style='color:#facc15 !important;'>🎄 Secret Santa, Sorted 🎄</h1>",
-        unsafe_allow_html=True
-    )
 
-    st.markdown(
-        "<p style='color:white !important; font-size:21px;'>A little magic, wherever your friends are! ✨</p>",
-        unsafe_allow_html=True
-    )
+    st.markdown("""
+    <div style="
+        background: linear-gradient(135deg, #064e3b, #14532d);
+        padding: 25px;
+        border-radius: 15px;
+        text-align: center;
+        margin-bottom: 30px;
+    ">
+        <h2 style="color: white !important; margin: 0;">
+            ✨ WELCOME ✨
+        </h2>
+    </div>
+    """, unsafe_allow_html=True)
 
-    st.markdown("### 🎁 ❄️ 🎅")
-
-    st.markdown("</div>", unsafe_allow_html=True)
+    st.markdown("## 🎄 Secret Santa, Sorted 🎄")
+    st.markdown("### A little magic, wherever your friends are! ✨")
+    st.markdown("# 🎁 ❄️ 🎅")
 
 elif page == "Home":
     st.title("🎅 Secret Santa, Sorted")
