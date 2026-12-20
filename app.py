@@ -158,14 +158,13 @@ page = st.sidebar.radio(
 # -----------------------------
 if page == "Welcome":
     st.markdown("""
-    <div style="
-        background: linear-gradient(135deg, #064e3b, #14532d);
-        padding: 80px 20px;
-        border-radius: 25px;
-        text-align: center;
-        border: 2px solid #d4af37;
-        margin-top: 50px;
-    ">
+    <div style="background: linear-gradient(135deg, #064e3b, #14532d);
+                padding: 80px 20px;
+                border-radius: 25px;
+                text-align: center;
+                border: 2px solid #d4af37;
+                margin-top: 50px;">
+
         <div style="font-size: 55px;">🎄 🎁 ❄️</div>
 
         <h1 style="color: #facc15; font-size: 45px;">
@@ -177,6 +176,7 @@ if page == "Welcome":
         </p>
 
         <div style="font-size: 35px;">🎅</div>
+
     </div>
     """, unsafe_allow_html=True)
 
