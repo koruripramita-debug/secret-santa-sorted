@@ -170,7 +170,12 @@ if page == "Welcome":
         """,
         unsafe_allow_html=True
     )
-
+    
+    st.markdown(
+    "<p style='color:white !important; font-size:24px;'>✨ WELCOME ✨</p>",
+    unsafe_allow_html=True
+    )
+    
     st.markdown(
         "<h1 style='color:#facc15 !important;'>🎄 Secret Santa, Sorted 🎄</h1>",
         unsafe_allow_html=True
