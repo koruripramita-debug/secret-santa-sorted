@@ -258,9 +258,9 @@ elif page == "Join a Group":
                         "wishlist": wishlist.strip()
                     }).execute()
                     st.success(f"Welcome to the group! 🎉")
-                except Exception:
-                    st.error("Could not join the group. Please check the group code and try again.")
-
+                except Exception as e:
+                    st.error("Could not create the group. Please check the error below.")
+                    st.exception(e)
 
 # -----------------------------
 # REVEAL SECRET SANTA
