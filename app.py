@@ -180,12 +180,12 @@ if page == "Welcome":
     </div>
     """, unsafe_allow_html=True)
 
-    elif page == "Home":
-        st.title("🎅 Secret Santa, Sorted")
-        st.subheader("A little magic, wherever your friends are! 🎁")
-        st.write("""
-        Organize a Secret Santa gift exchange with friends and family,
-        even when everyone lives in different cities.
+elif page == "Home":
+    st.title("🎅 Secret Santa, Sorted")
+    st.subheader("A little magic, wherever your friends are! 🎁")
+    st.write("""
+    Organize a Secret Santa gift exchange with friends and family,
+    even when everyone lives in different cities.
 
     **How it works:**
     1. An organizer creates a group.
