@@ -197,11 +197,12 @@ elif page == "Create a Group":
 
                 group_result = supabase.table("santa_groups").insert({
                     "group_code": code,
+                    "group_name": group_name.strip(),
                     "organizer_name": organizer.strip(),
                     "organizer_pin_hash": hash_pin(pin),
                     "budget": float(budget),
                     "exchange_date": str(exchange_date)
-                }).execute()
+                }).select().execute()
 
                 if not group_result.data:
                     raise RuntimeError("Group could not be created.")
