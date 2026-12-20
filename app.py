@@ -112,6 +112,9 @@ st.markdown("""
 .stApp h2, .stApp h3 { color: #be123c !important; }
 .stApp p, .stApp li, .stApp label, .stApp .stMarkdown,
 .stApp [data-testid="stCaptionContainer"] { color: #38212b !important; }
+.stApp [data-testid="stAlert"] p {
+    color: #ffffff !important;
+}
 .stApp input, .stApp textarea {
     background-color: #ffffff !important;
     color: #38212b !important;
