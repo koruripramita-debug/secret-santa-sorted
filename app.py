@@ -137,6 +137,12 @@ st.markdown("""
 [data-testid="stSidebar"] label p, [data-testid="stSidebar"] span,
 [data-testid="stSidebar"] div { color: #ffffff !important; }
 .stAlert { border-radius: 12px; }
+.stApp .welcome-banner p {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-size: 40px !important;
+    font-weight: 900 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -160,21 +166,14 @@ page = st.sidebar.radio(
 if page == "Welcome":
 
     st.markdown("""
-    <div style="
+    <div class="welcome-banner" style="
         background: linear-gradient(135deg, #064e3b, #14532d);
         padding: 35px;
         border-radius: 15px;
         text-align: center;
         margin-bottom: 30px;
     ">
-        <div style="
-            color: white !important;
-            font-size: 40px;
-            font-weight: 900;
-            font-family: Arial, sans-serif;
-        ">
-            ✨🎁✨ WELCOME ✨🎁✨
-        </div>
+        <p>✨🎁✨ WELCOME ✨🎁✨</p>
     </div>
     """, unsafe_allow_html=True)
 
