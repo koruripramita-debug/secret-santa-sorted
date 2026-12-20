@@ -162,12 +162,17 @@ if page == "Welcome":
     st.markdown("""
     <div style="
         background: linear-gradient(135deg, #064e3b, #14532d);
-        padding: 25px;
+        padding: 35px;
         border-radius: 15px;
         text-align: center;
         margin-bottom: 30px;
     ">
-        <h2 style="color: white !important; margin: 0;">
+        <h2 style="
+            color: white !important;
+            font-size: 36px !important;
+            font-weight: bold;
+            margin: 0;
+        ">
             ✨ WELCOME ✨
         </h2>
     </div>
