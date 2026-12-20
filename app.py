@@ -168,12 +168,12 @@ if page == "Welcome":
         margin-bottom: 30px;
     ">
         <p style="
-            color: #ffffff;
+            color: #FFFAFA;
             font-size: 50px;
             font-weight: 900;
             margin: 0;
         ">
-            ✨ WELCOME ✨
+            ✨🎁✨ WELCOME ✨🎁✨
         </p>
     </div>
     """, unsafe_allow_html=True)
