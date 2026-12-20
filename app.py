@@ -169,7 +169,7 @@ if page == "Welcome":
     ">
         <h2 style="
             color: white !important;
-            font-size: 36px !important;
+            font-size: 40px !important;
             font-weight: bold;
             margin: 0;
         ">
