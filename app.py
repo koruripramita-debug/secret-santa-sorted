@@ -168,12 +168,11 @@ if page == "Welcome":
         margin-bottom: 30px;
     ">
         <p style="
-            .welcome-text {
-            color: #ffffff !important;
+            color: #ffffff; !important;
             -webkit-text-fill-color: #ffffff !important;
-            font-size: 40px !important;
-            font-weight: 900 !important;
-            }
+            font-size: 40px; !important;
+            font-weight: 900; !important;
+            margin: 0;
         ">
             ✨🎁✨ WELCOME ✨🎁✨
         </p>
