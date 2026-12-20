@@ -219,8 +219,8 @@ elif page == "Create a Group":
                 st.code(code)
                 st.warning("Save your group code. Share it with your friends!")
            except Exception as e:
-    st.error("Could not create the group. Please check the error below.")
-    st.exception(e)
+                st.error("Could not create the group. Please check the error below.")
+                st.exception(e)
 
 
 # -----------------------------
