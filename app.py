@@ -168,8 +168,8 @@ if page == "Welcome":
         margin-bottom: 30px;
     ">
         <p style="
-            color: #FFFAFA;
-            font-size: 50px;
+            color: #FFFFFF;
+            font-size: 40px;
             font-weight: 900;
             margin: 0;
         ">
