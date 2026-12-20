@@ -113,12 +113,36 @@ st.markdown("""
 }
 
 /* Sidebar */
+
+/* Sidebar background and all menu text */
 [data-testid="stSidebar"] {
-    background-color: #251b20;
+    background-color: #251b20 !important;
 }
 
-[data-testid="stSidebar"] * {
-    color: #ffffff;
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] label p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] div {
+    color: #ffffff !important;
+}
+
+/* Sidebar radio buttons */
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+    color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label p {
+    color: #ffffff !important;
+}
+
+/* Warning and information messages */
+.stAlert,
+.stAlert p,
+.stAlert span {
+    color: #ffffff !important;
 }
 
 /* Alerts */
